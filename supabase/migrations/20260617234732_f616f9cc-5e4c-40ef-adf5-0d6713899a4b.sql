@@ -1,0 +1,1 @@
+ALTER TABLE public.ministry_disciples ADD COLUMN IF NOT EXISTS birthday date;

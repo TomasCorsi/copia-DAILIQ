@@ -1,0 +1,1 @@
+ALTER TABLE public.mood_entries ADD COLUMN IF NOT EXISTS ai_verse TEXT;

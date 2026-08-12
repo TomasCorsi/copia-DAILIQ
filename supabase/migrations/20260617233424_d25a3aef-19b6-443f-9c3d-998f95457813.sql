@@ -1,0 +1,1 @@
+ALTER TABLE public.routine_exercises ADD COLUMN IF NOT EXISTS exercise_id text;
